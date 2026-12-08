@@ -68,6 +68,8 @@
 
 ## 使用方法
 
+> 第一次使用前需先按下面「安装」生成一次 `FastRefFix.swp`。
+
 1. 打开 SolidWorks（无需打开任何文件）
 2. `工具` → `宏` → `运行`，选择 `FastRefFix.swp`
 3. 在弹出的文件夹选择对话框中，选择工程图所在的根目录
@@ -82,9 +84,26 @@
 
 ## 安装
 
-1. 下载 `FastRefFix.bas`
-2. 在 SolidWorks 中：`工具` → `宏` → `新建` → 粘贴代码 → 保存为 `.swp`
-3. 可选：添加到 SolidWorks 自定义工具栏，绑定快捷键
+> 仓库提供的是 `.bas` 源码。SolidWorks 宏工程 `.swp` 必须在你自己的 SolidWorks 里生成一次（约 1 分钟），生成后存好即可长期使用。
+
+**下载**：到 [Releases](https://github.com/mdmodule/sw-ref-repair/releases) 取 `FastRefFix.bas`，或直接下 `FastRefFix_v1.0.zip`（含源码 + 使用说明.txt）。
+
+**方式 A：导入（推荐，不用手动复制）**
+
+1. SolidWorks → `工具` → `宏` → `新建`，保存为 `FastRefFix.swp`
+2. VBA 编辑器 → `文件` → `导入文件` → 选 `FastRefFix.bas`
+3. 关闭 VBA 编辑器（自动保存）
+
+**方式 B：手动粘贴**
+
+1. `工具` → `宏` → `新建`，保存为 `FastRefFix.swp`
+2. 用记事本打开 `FastRefFix.bas`，全选复制
+3. 粘贴到 VBA 编辑器左侧「模块1」，替换原有全部内容
+4. `Ctrl+S` 保存，关闭 VBA 编辑器
+
+生成一次之后，日常只需 `工具` → `宏` → `运行` → 选这个 `.swp`。
+
+可选：把 `.swp` 拖进 SolidWorks 工具栏，绑定快捷键。
 
 ## 许可
 
